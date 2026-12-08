@@ -7,7 +7,6 @@
   "fresh_COEVO_entries.json": "e3ea699a0ff7fab3418b9898911b87548494f2a50302eeab38dce32f128c6fb4",
   "VERIFICATION_RESULTS.json": "95d6255d0aebc9f5332b738ac1ad53c92c3e2698cc434842dbe10c3e276a8ada",
   "SALTS.commitment.json": "6730526a6365720bdecadb986f294f6d29d753d51e1a89e9d6188bae2fcfd1b3",
-  "verify_oel_offline.py": "6b94202ac903e611e7f6442e0f6294fd150b81fc3a7a24129585b3d00e094466",
   "fresh_PROC_entries.json": "3bb31afdc9b32760ff46d0febcf601e22d8dcbd95356c29fe478d72ace7d880a",
   "fresh_GEN_entries.json": "3c334cd9b29809655db0032ca24cc0d03b5b8f6fc9ef23dab2290388ef59e48b",
   "SALTS.revealed.json": "295756a2f11340f7a189cf41ed55d9b10f2f6496da7393863c70a4f5b34904bc",
@@ -30,5 +29,5 @@
   "bundle/entries/fresh_PROC.json": "3bb31afdc9b32760ff46d0febcf601e22d8dcbd95356c29fe478d72ace7d880a",
   "bundle/entries/fresh_COEVO.json": "e3ea699a0ff7fab3418b9898911b87548494f2a50302eeab38dce32f128c6fb4"
  },
- "count": 27
+ "count": 26
 }
